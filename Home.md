@@ -8,6 +8,10 @@ Find documents on sources and solutions for maritime applications.
 - Mapping (Sonar, etc.)
 - Communication
 - Testing
+- Power
+- Electronics
+- Firmware
+- Simulation
 - Responsibility
 
 Find links to other useful pages on
